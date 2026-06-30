@@ -1,0 +1,32 @@
+{
+  "users": [
+    { "username": "admin", "email": "admin@cablesim.local", "role": "admin", "full_name": "System Administrator" },
+    { "username": "jsmith", "email": "supervisor@cablesim.local", "role": "supervisor", "full_name": "Jane Smith" },
+    { "username": "mchen", "email": "operator@cablesim.local", "role": "operator", "full_name": "Michael Chen" }
+  ],
+  "cable_types": [
+    { "code": "PWR-0.6-1KV", "name": "0.6/1 kV Power Cable", "conductor_count": 3, "diameter_mm": 25.4, "insulation_type": "XLPE", "voltage_rating_kv": 1.0 },
+    { "code": "FIB-SM-24C", "name": "24-Core Single-Mode Fiber", "conductor_count": 24, "diameter_mm": 12.7, "insulation_type": "PE", "voltage_rating_kv": 0.0 },
+    { "code": "COAX-RG11", "name": "RG-11 Coaxial Cable", "conductor_count": 1, "diameter_mm": 10.3, "insulation_type": "Foam PE", "voltage_rating_kv": 0.5 },
+    { "code": "CTRL-12P", "name": "12-Pair Control Cable", "conductor_count": 24, "diameter_mm": 18.5, "insulation_type": "PVC", "voltage_rating_kv": 0.6 },
+    { "code": "MV-11KV", "name": "11 kV Medium Voltage Cable", "conductor_count": 1, "diameter_mm": 32.0, "insulation_type": "XLPE", "voltage_rating_kv": 11.0 },
+    { "code": "CAT6A-UTP", "name": "Cat6A UTP Data Cable", "conductor_count": 8, "diameter_mm": 7.6, "insulation_type": "PE", "voltage_rating_kv": 0.0 }
+  ],
+  "machines": [
+    { "code": "EXT-01", "name": "Extruder Line 1", "machine_type": "extruder", "location": "Hall A - Bay 1", "capacity_m_per_min": 12.5 },
+    { "code": "STR-01", "name": "Planetary Strander 1", "machine_type": "strander", "location": "Hall A - Bay 2", "capacity_m_per_min": 18.0 },
+    { "code": "ARM-01", "name": "Steel Tape Armoring", "machine_type": "armoring", "location": "Hall A - Bay 3", "capacity_m_per_min": 15.0 },
+    { "code": "JKT-01", "name": "Jacket Extruder 1", "machine_type": "jacketing", "location": "Hall B - Bay 1", "capacity_m_per_min": 20.0 },
+    { "code": "TST-01", "name": "High Voltage Tester", "machine_type": "tester", "location": "Hall B - QC Lab", "capacity_m_per_min": 30.0 },
+    { "code": "SPL-01", "name": "Automatic Spooler 1", "machine_type": "spooler", "location": "Hall B - Bay 4", "capacity_m_per_min": 25.0 },
+    { "code": "EXT-02", "name": "Extruder Line 2", "machine_type": "extruder", "location": "Hall A - Bay 4", "capacity_m_per_min": 10.0 },
+    { "code": "CAP-01", "name": "Capstan Puller 1", "machine_type": "capstan", "location": "Hall A - Bay 5", "capacity_m_per_min": 22.0 }
+  ],
+  "production_orders": [
+    { "order_number": "PO-2026-001", "cable_type_code": "PWR-0.6-1KV", "quantity_m": 1500, "status": "in_progress", "priority": "high" },
+    { "order_number": "PO-2026-002", "cable_type_code": "FIB-SM-24C", "quantity_m": 3000, "status": "scheduled", "priority": "normal" },
+    { "order_number": "PO-2026-003", "cable_type_code": "MV-11KV", "quantity_m": 800, "status": "completed", "priority": "urgent" },
+    { "order_number": "PO-2026-004", "cable_type_code": "CTRL-12P", "quantity_m": 600, "status": "draft", "priority": "low" },
+    { "order_number": "PO-2026-005", "cable_type_code": "COAX-RG11", "quantity_m": 1200, "status": "on_hold", "priority": "normal" }
+  ]
+}

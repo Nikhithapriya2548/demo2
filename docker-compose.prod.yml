@@ -1,0 +1,16 @@
+# Production Docker Compose override
+# Usage: docker compose -f docker-compose.yml -f docker-compose.prod.yml up --build
+
+services:
+  backend:
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 4
+    volumes: []
+    environment:
+      BACKEND_RELOAD: "false"
+
+  frontend:
+    build:
+      target: production
+    ports:
+      - "80:80"
+    volumes: []
